@@ -38,3 +38,19 @@ Bill Of Materials:
 <img width="316" height="205" alt="Part 2 Ankita" src="https://github.com/user-attachments/assets/b95f562c-1bac-48fd-bacf-f30987d745b1" />
 <img width="451" height="436" alt="Part 3 Ankita" src="https://github.com/user-attachments/assets/5e30235b-a527-42ea-9e00-71870fb31e97" />
 <img width="343" height="322" alt="Part 4 Ankita" src="https://github.com/user-attachments/assets/81bf5977-d302-49b5-a42f-cc8146450d40" />
+
+3D Diagrams of Ritika:
+
+<img width="1600" height="900" alt="Ritika Part 1" src="https://github.com/user-attachments/assets/f9c351f3-b3e1-4f00-b568-3bb211c679bb" />
+<img width="1600" height="900" alt="Ritika Part 2" src="https://github.com/user-attachments/assets/9d6b3997-7723-4809-bfcf-4d4c9e540e8c" />
+
+3D Diagrams of Harshavardhan:
+
+<img width="1280" height="720" alt="Harshavardhan Part 1" src="https://github.com/user-attachments/assets/1dc88602-68b0-4533-bc2c-ecadcd641e88" />
+<img width="720" height="1280" alt="Harshavardhan Part 2" src="https://github.com/user-attachments/assets/1225460e-59b4-4984-b8c9-fb36f7f4f092" />
+<img width="720" height="1280" alt="Harshavardhan Part 3" src="https://github.com/user-attachments/assets/7f0391ea-2df0-455e-994d-b59f98cd82ca" />
+
+Final Assembly:
+
+<img width="1600" height="900" alt="Final Assembly" src="https://github.com/user-attachments/assets/9b75e6e1-48d6-4270-9177-b7e6c3c58359" />
+
