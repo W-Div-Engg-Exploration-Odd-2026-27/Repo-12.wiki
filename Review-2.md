@@ -25,6 +25,10 @@ Bill Of Materials:
 
 <img width="1080" height="1130" alt="BOM" src="https://github.com/user-attachments/assets/dcb58c4f-4439-4e8f-8873-2b1e38f0c448" />
 
+Circuit Diagram:
+
+<img width="1280" height="720" alt="Circuit Diagram" src="https://github.com/user-attachments/assets/bf992b60-f3a0-478f-b9e3-6775d51a7bc4" />
+
 
 3D Diagrams of Suyog:
 
@@ -49,6 +53,8 @@ Bill Of Materials:
 <img width="1280" height="720" alt="Harshavardhan Part 1" src="https://github.com/user-attachments/assets/1dc88602-68b0-4533-bc2c-ecadcd641e88" />
 <img width="720" height="1280" alt="Harshavardhan Part 2" src="https://github.com/user-attachments/assets/1225460e-59b4-4984-b8c9-fb36f7f4f092" />
 <img width="720" height="1280" alt="Harshavardhan Part 3" src="https://github.com/user-attachments/assets/7f0391ea-2df0-455e-994d-b59f98cd82ca" />
+<img width="720" height="1280" alt="Harshavardhan Part 4" src="https://github.com/user-attachments/assets/b01ad83d-f91c-424a-b529-21b5475bcc54" />
+
 
 Final Assembly:
 
